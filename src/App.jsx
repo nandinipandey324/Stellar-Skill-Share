@@ -132,7 +132,7 @@ export default function App() {
       <header className="app-header">
         <div className="brand">
           <div className="brand-dot" />
-          <h1>SkillNet Protocol</h1>
+          <h1>Skill Share</h1>
         </div>
         <div className="header-right">
           {publicKey ? (
