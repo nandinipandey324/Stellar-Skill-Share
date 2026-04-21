@@ -17,7 +17,7 @@
 
 **https://youtu.be/vA6LBusJLRU**
 
-Covers: wallet connection → joining the bank → listing a service → booking → confirming completion.
+
 
 ---
 
